@@ -83,6 +83,14 @@ footer .priv p{padding:.35rem 0 0;max-width:42em}
 .who{display:block;font:650 1.0625rem/1.4 var(--text);margin-top:.6rem;letter-spacing:0}
 .fb{display:inline-block;font-weight:700;border:2px solid currentColor;border-radius:var(--r,4px);padding:.55rem 1.1rem;margin:0 0 1.5rem;text-decoration:none}
 .fb:hover{text-decoration:underline;text-underline-offset:.2em}
+/* Heads-up when someone calls outside business hours */
+.heads{width:min(30rem,calc(100vw - 2rem));padding:1.5rem;border:0;border-radius:min(var(--r,4px),16px);background:#fff;color:var(--ink)}
+.heads::backdrop{background:rgba(0,0,0,.6)}
+.heads h2{font-size:1.625rem;line-height:1.2}
+.heads p{margin-top:.75rem}
+.heads .go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+.heads .btn{flex:1 1 10rem;font-family:inherit;font-size:1.1875rem;line-height:1.25;padding:.8rem 1rem;cursor:pointer}
+.heads .later{background:transparent;border-color:currentColor;color:inherit}
 </style>
 </head>
 <body>
@@ -91,29 +99,33 @@ footer .priv p{padding:.35rem 0 0;max-width:42em}
  <p class="early"><small>Open every morning at</small>4:30</p></div></header>
 <main>
 <div class="tray"><img src="photos/iced-donuts.jpg" width="1211" height="908" alt="A tray of iced donuts in pink, blue, green, orange and chocolate"></div>
-<section><div class="in"><h2>Work out your dozen</h2><p style="margin-top:.75rem;max-width:36em">Fill the box, then call it in or read it out at the counter. Nothing gets ordered from this page.</p>
+<section><div class="in"><h2>Work out your dozen</h2><p style="margin-top:.75rem;max-width:36em">Fill the box, then call it in to us or read it out at the counter. Nothing gets ordered from this page.</p>
  <div class="build"><div class="box" id="box" aria-hidden="true"></div><div><div id="rows"></div><p class="say" id="say" aria-live="polite"></p><div class="acts" style="margin-top:.5rem"><a class="btn" href="tel:+18702844098">Call 870-284-4098</a></div></div></div></div></section>
-<section class="also"><div class="in eat"><div><h2>Also in the shop</h2><ul><li>Filled donuts, and you pick the filling</li><li>Donut holes and cinnamon rolls</li><li>Kolaches</li><li>Breakfast sandwiches</li><li>Biscuits and gravy</li><li>Coffee, milk and soft drinks</li></ul><p>The jelly fillings on the sign are raspberry, strawberry, cherry and lemon.</p><p>There's room to sit down inside. For a big office or church order, call the day before.</p></div><img src="photos/kolaches-coffee.jpg" width="1150" height="730" alt="Two kolaches, a jelly donut and a cup of coffee" loading="lazy"></div></section>
+<section class="also"><div class="in eat"><div><h2>Also in our shop</h2><ul><li>Filled donuts, and you pick the filling</li><li>Donut holes and cinnamon rolls</li><li>Kolaches</li><li>Breakfast sandwiches</li><li>Biscuits and gravy</li><li>Coffee, milk and soft drinks</li></ul><p>Our jelly fillings include raspberry, strawberry, cherry and lemon.</p><p>We have room to sit down inside. For a big office or church order, call us the day before.</p></div><img src="photos/kolaches-coffee.jpg" width="1150" height="730" alt="Two kolaches, a jelly donut and a cup of coffee" loading="lazy"></div></section>
 <section class="said"><div class="in"><blockquote class="first">“Been here 20+ times and never had one bad thing.”<span class="who">Brutally Honest Reviews</span></blockquote><blockquote style="margin-top:2rem">“They're sold as blanks & you decide what filling you want in the donut!”<span class="who">Hillary C.</span></blockquote><blockquote>“Its also nice that they are in a shopping center that isnt busy in the morning.”<span class="who">Kaitlyn M.</span></blockquote><p class="small" style="margin-top:1.75rem">From three customers' Google reviews. <a href="https://www.google.com/maps/search/?api=1&amp;query=Jonesboro+Donuts+Valley+View+5510+Southwest+Dr%2C+Unit+10%2C+Jonesboro%2C+AR+72404&amp;query_place_id=ChIJzXBUGQAv1IcRQMaF2m_fFnE">Read all of them on Google</a></p></div></section>
-<section style="padding-top:0"><div class="in find"><div><h2>Find the shop</h2><address>5510 Southwest Dr, Unit 10<br>Jonesboro, AR 72404<br><a href="tel:+18702844098">870-284-4098</a></address>
-<a class="fb" href="https://www.facebook.com/p/Jonesboro-Donuts-valley-view-61563871506417/">See them on Facebook</a><p>Open every day from 4:30 am to 1:00 pm.</p><p class="small">Want a certain kind? Come early or call ahead.</p></div><div class="map" data-title="Map to 5510 Southwest Dr, Unit 10, Jonesboro" data-map="https://www.google.com/maps?q=Jonesboro+Donuts+Valley+View+5510+Southwest+Dr%2C+Unit+10%2C+Jonesboro%2C+AR+72404&amp;z=15&amp;output=embed"><button class="showmap" type="button">Show the map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Jonesboro+Donuts+Valley+View+5510+Southwest+Dr%2C+Unit+10%2C+Jonesboro%2C+AR+72404&amp;query_place_id=ChIJzXBUGQAv1IcRQMaF2m_fFnE">Open in Google Maps</a></div></div></section>
+<section style="padding-top:0"><div class="in find"><div><h2>Find our shop</h2><address>5510 Southwest Dr, Unit 10<br>Jonesboro, AR 72404<br><a href="tel:+18702844098">870-284-4098</a></address>
+<a class="fb" href="https://www.facebook.com/p/Jonesboro-Donuts-valley-view-61563871506417/">See us on Facebook</a><p>We're open every day from 4:30 am to 1:00 pm.</p><p class="small">Want a certain kind? Come early or call us ahead.</p></div><div class="map" data-title="Map to 5510 Southwest Dr, Unit 10, Jonesboro" data-map="https://www.google.com/maps?q=Jonesboro+Donuts+Valley+View+5510+Southwest+Dr%2C+Unit+10%2C+Jonesboro%2C+AR+72404&amp;z=15&amp;output=embed"><button class="showmap" type="button">Show the map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Jonesboro+Donuts+Valley+View+5510+Southwest+Dr%2C+Unit+10%2C+Jonesboro%2C+AR+72404&amp;query_place_id=ChIJzXBUGQAv1IcRQMaF2m_fFnE">Open in Google Maps</a></div></div></section>
 </main>
 <footer><div class="in"><p>Jonesboro Donuts Valley View, 5510 Southwest Dr, Unit 10, Jonesboro, AR 72404</p><p class="small">Student concept, not affiliated with or approved by the business.</p><p class="small">Photos and reviews are from the Google listing.</p><details class="priv"><summary>Privacy</summary><p>This site has no cookies, forms or visitor tracking, and it doesn't store anything about you. If you tap Show the map, the map comes from Google, which can see your IP address and may set its own cookies. The company that hosts this site may keep basic visit logs.</p></details></div></footer>
 <nav class="bar" aria-label="Contact"><a class="btn" href="tel:+18702844098">Call</a><a class="btn two" href="https://www.google.com/maps/dir/?api=1&amp;destination=Jonesboro+Donuts+Valley+View+5510+Southwest+Dr%2C+Unit+10%2C+Jonesboro%2C+AR+72404&amp;destination_place_id=ChIJzXBUGQAv1IcRQMaF2m_fFnE">Directions</a></nav>
+<dialog class="heads" id="heads" aria-labelledby="heads-t" aria-describedby="heads-w"><h2 id="heads-t">We might be closed</h2><p id="heads-w"></p><div class="go"><a class="btn" href="tel:+18702844098">Call anyway</a><button class="btn later" type="button">Not now</button></div></dialog>
 <script>
 // Shop time, whatever time zone the visitor is in. Times are minutes after midnight.
-(function(){
+function hours(){
  var H=[[270,780],[270,780],[270,780],[270,780],[270,780],[270,780],[270,780]],NAMES=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
  function t(m){var h=Math.floor(m/60),n=m%60;return m===720?'noon':((h%12)||12)+':'+(n<10?'0':'')+n+(h<12?' am':' pm')}
  var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
  var d=NAMES.indexOf(p.weekday),m=+p.hour*60+ +p.minute,md=p.month+'/'+p.day,s,i;
- var row=document.querySelector('[data-d="'+d+'"]');if(row)row.classList.add('now');
  var holiday=['1/1','7/4','12/24','12/25'].indexOf(md)>=0||(p.month==='11'&&d===4&&+p.day>=22&&+p.day<=28);
- if(holiday)s='It\'s a holiday. Call to check today\'s hours.';
- else if(H[d]&&m>=H[d][0]&&m<H[d][1])s='Open now until '+t(H[d][1])+'.';
- else if(H[d]&&m<H[d][0])s='Closed right now. Opens at '+t(H[d][0])+' today.';
- else for(i=1;i<8;i++){var n=(d+i)%7;if(H[n]){s='Closed right now. Opens '+(i===1?'tomorrow':NAMES[n])+' at '+t(H[n][0])+'.';break}}
- document.querySelectorAll('.status').forEach(function(e){e.textContent=s});
+ if(holiday)return {day:d,open:false,text:'It\'s a holiday. Call us to check today\'s hours.',why:'It\'s a holiday, so our hours may be different today.'};
+ if(H[d]&&m>=H[d][0]&&m<H[d][1])return {day:d,open:true,text:'Open now until '+t(H[d][1])+'.'};
+ if(H[d]&&m<H[d][0])s='We open at '+t(H[d][0])+' today.';
+ else for(i=1;i<8;i++){var n=(d+i)%7;if(H[n]){s='We open '+(i===1?'tomorrow':NAMES[n])+' at '+t(H[n][0])+'.';break}}
+ return {day:d,open:false,text:'We\'re closed right now. '+s,why:s};
+}
+(function(){
+ var h=hours(),row=document.querySelector('[data-d="'+h.day+'"]');if(row)row.classList.add('now');
+ document.querySelector('.status').textContent=h.text;
 })();
 
 // Dozen planner. It only helps people decide, it doesn't send an order.
@@ -134,6 +146,19 @@ footer .priv p{padding:.35rem 0 0;max-width:42em}
   [].forEach.call(rows.children,function(r,i){r.querySelector('output').textContent=K[i][2];var b=r.querySelectorAll('button');b[0].disabled=!K[i][2];b[1].disabled=n>=12});
   say.textContent=!n?'The box is empty.':(n===12?'Ask for a dozen: ':n+' so far: ')+w.join(', ')+'.'}
  draw();
+})();
+// Outside business hours, give people a heads-up before the call goes through
+(function(){
+ var box=document.getElementById('heads');if(!box.showModal)return;
+ document.addEventListener('click',function(e){
+  var a=e.target.closest('a[href^="tel:"]');if(!a||box.contains(a))return;
+  var h=hours();if(h.open)return;
+  e.preventDefault();document.getElementById('heads-w').textContent=h.why;box.showModal();
+ });
+ box.addEventListener('click',function(e){
+  var r=box.getBoundingClientRect(),out=e.target===box&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom);
+  if(out||e.target.closest('.btn'))box.close();
+ });
 })();
 // Nothing loads from Google until someone asks for the map
 document.querySelector('.showmap').addEventListener('click',function(){
